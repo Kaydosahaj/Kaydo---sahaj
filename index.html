@@ -909,5 +909,98 @@ root.appendChild(d);
 })();
 </script>
 
+<section id="bsa-section" style="padding:20px;background:#f3f0e8;border-radius:14px;margin:15px 0;color:#17365d;">
+
+<h2 style="text-align:center;">⚖️ BSA 2023</h2>
+<h3 style="text-align:center;">ભારતીય સાક્ષ્ય અધિનિયમ, 2023</h3>
+<p style="text-align:center;">12 અધ્યાય | 170 કલમો</p>
+
+<input id="bsaSearch" type="number" min="1" max="170"
+placeholder="કલમ નંબર લખો (1 થી 170)"
+style="width:100%;padding:12px;box-sizing:border-box;border:1px solid #aaa;border-radius:8px;">
+
+<button onclick="bsaFind()"
+style="width:100%;padding:12px;margin-top:8px;background:#17365d;color:white;border:0;border-radius:8px;">
+🔍 કલમ શોધો
+</button>
+
+<div id="bsaResult" style="padding:12px;background:white;margin-top:12px;border-radius:8px;">
+કલમ પસંદ કરો.
+</div>
+
+<div id="bsaList"></div>
+
+<p style="margin-top:20px;">
+<a href="https://www.indiacode.nic.in/indiacode/bitstream/123456789/20063/1/aa202347.pdf"
+target="_blank">📖 સત્તાવાર BSA Bare Act PDF</a>
+</p>
+
+</section>
+
+<script>
+(function(){
+
+const chapters=[
+[1,2,"પ્રારંભિક જોગવાઈઓ"],
+[3,50,"હકીકતોની સુસંગતતા"],
+[51,53,"સાબિત કરવાની જરૂર ન હોય તેવી હકીકતો"],
+[54,55,"મૌખિક પુરાવો"],
+[56,93,"દસ્તાવેજી પુરાવો"],
+[94,103,"દસ્તાવેજી પુરાવાથી મૌખિક પુરાવાનો બાકાત"],
+[104,120,"પુરાવાનો ભાર"],
+[121,123,"એસ્ટોપલ"],
+[124,139,"સાક્ષીઓ"],
+[140,168,"સાક્ષીઓની તપાસ"],
+[169,169,"પુરાવાની અયોગ્ય સ્વીકૃતિ અને અસ્વીકૃતિ"],
+[170,170,"રદબાતલ અને બચાવ"]
+];
+
+const list=document.getElementById("bsaList");
+const result=document.getElementById("bsaResult");
+
+function findChapter(n){
+return chapters.find(c=>n>=c[0]&&n<=c[1]);
+}
+
+function showSection(n){
+const c=findChapter(n);
+result.innerHTML=
+"<h3>BSA કલમ "+n+"</h3>"+
+"<p><b>અધ્યાય:</b> "+c[2]+"</p>"+
+"<p><b>કલમ નંબર:</b> "+n+"</p>"+
+"<p>આ કલમનો મૂળ કાયદાકીય પાઠ અને સરળ ગુજરાતી સમજૂતી સત્તાવાર Bare Act સાથે ચકાસીને ઉમેરવાની રહેશે.</p>"+
+"<a target='_blank' href='https://www.indiacode.nic.in/indiacode/bitstream/123456789/20063/1/aa202347.pdf'>સત્તાવાર કાયદો વાંચો</a>";
+}
+
+window.bsaFind=function(){
+const n=Number(document.getElementById("bsaSearch").value);
+if(Number.isInteger(n)&&n>=1&&n<=170){
+showSection(n);
+}else{
+result.textContent="1 થી 170 વચ્ચેનો સાચો કલમ નંબર લખો.";
+}
+};
+
+chapters.forEach((c,i)=>{
+const heading=document.createElement("h3");
+heading.textContent="અધ્યાય "+(i+1)+" – "+c[2]+" (કલમ "+c[0]+" થી "+c[1]+")";
+list.appendChild(heading);
+
+const grid=document.createElement("div");
+grid.style.cssText="display:grid;grid-template-columns:repeat(5,1fr);gap:6px;";
+
+for(let n=c[0];n<=c[1];n++){
+const btn=document.createElement("button");
+btn.textContent=n;
+btn.style.cssText="padding:9px 3px;background:#17365d;color:white;border:0;border-radius:6px;";
+btn.onclick=()=>showSection(n);
+grid.appendChild(btn);
+}
+list.appendChild(grid);
+});
+
+})();
+</script>
+
 </body>
 </html>
