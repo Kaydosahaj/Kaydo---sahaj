@@ -1002,5 +1002,104 @@ list.appendChild(grid);
 })();
 </script>
 
+<section id="legal-rights" style="padding:20px;background:#f3f0e8;border-radius:14px;margin:15px 0;color:#17365d;">
+
+<h2 style="text-align:center;">⚖️ નાગરિકોના કાનૂની અધિકારો</h2>
+
+<p style="text-align:center;">
+તમારા અધિકારો જાણો, જાગૃત નાગરિક બનો.
+</p>
+
+<div style="display:grid;grid-template-columns:repeat(2,1fr);gap:10px;">
+
+<button onclick="showRights('constitution')">
+🇮🇳<br>મૂળભૂત અધિકારો
+</button>
+
+<button onclick="showRights('police')">
+👮<br>પોલીસ સમક્ષ અધિકારો
+</button>
+
+<button onclick="showRights('women')">
+👩‍⚖️<br>મહિલાઓના અધિકારો
+</button>
+
+<button onclick="showRights('children')">
+📚<br>બાળકોના અધિકારો
+</button>
+
+<button onclick="showRights('legal')">
+⚖️<br>મફત કાનૂની સહાય
+</button>
+
+<button onclick="showRights('consumer')">
+🛡️<br>ગ્રાહક અધિકારો
+</button>
+
+</div>
+
+<div id="rightsInfo" style="background:white;padding:15px;margin-top:15px;border-radius:10px;">
+<h3>તમારા અધિકારો જાણો</h3>
+<p>ઉપરના વિભાગમાંથી કોઈ એક પસંદ કરો.</p>
+</div>
+
+</section>
+
+<script>
+function showRights(type){
+
+const data={
+
+constitution:{
+title:"મૂળભૂત અધિકારો",
+text:"ભારતીય બંધારણના ભાગ 3માં મૂળભૂત અધિકારો આપવામાં આવ્યા છે. અનુચ્છેદ 14 સમાનતાનો અધિકાર, અનુચ્છેદ 19 કેટલીક સ્વતંત્રતાઓ અને અનુચ્છેદ 21 જીવન તથા વ્યક્તિગત સ્વતંત્રતાનું રક્ષણ કરે છે."
+},
+
+police:{
+title:"પોલીસ સમક્ષ અધિકારો",
+text:"ધરપકડનું કારણ જાણવાનો અધિકાર, વકીલની મદદ લેવાનો અધિકાર, ધરપકડ પછી 24 કલાકમાં મેજિસ્ટ્રેટ સમક્ષ રજૂ થવાનો અધિકાર (મુસાફરીનો સમય બાદ કરતાં) અને કાયદા મુજબ મૌન રહેવાનો તથા પોતે જ પોતાની વિરુદ્ધ સાક્ષી ન બનવાનો બંધારણીય અધિકાર છે."
+},
+
+women:{
+title:"મહિલાઓના કાનૂની અધિકારો",
+text:"મહિલાઓને સમાનતાનો અધિકાર, ઘરેલુ હિંસા સામે કાનૂની રક્ષણ, કાર્યસ્થળે જાતીય સતામણી સામે રક્ષણ અને મફત કાનૂની સહાય માટે પાત્રતા મુજબ અધિકાર મળે છે."
+},
+
+children:{
+title:"બાળકોના અધિકારો",
+text:"6 થી 14 વર્ષનાં બાળકોને અનુચ્છેદ 21A હેઠળ મફત અને ફરજિયાત શિક્ષણનો અધિકાર છે. બાળકોને શોષણ અને જોખમી બાળમજૂરી સામે કાનૂની રક્ષણ મળે છે."
+},
+
+legal:{
+title:"મફત કાનૂની સહાય",
+text:"Legal Services Authorities Act, 1987 હેઠળ પાત્ર વ્યક્તિઓ મફત કાનૂની સહાય મેળવી શકે છે. મહિલા, બાળક અને અન્ય કાયદામાં દર્શાવેલી શ્રેણીના લોકો તેનો લાભ મેળવી શકે છે. NALSA હેલ્પલાઇન: 15100."
+},
+
+consumer:{
+title:"ગ્રાહક અધિકારો",
+text:"Consumer Protection Act, 2019 ગ્રાહકોને સુરક્ષા, માહિતી મેળવવા, પસંદગી, સાંભળવામાં આવવા અને યોગ્ય વળતર મેળવવા જેવા અધિકારો આપે છે."
+}
+
+};
+
+const item=data[type];
+
+document.getElementById("rightsInfo").innerHTML=
+"<h3>"+item.title+"</h3><p>"+item.text+"</p>";
+
+}
+</script>
+
+<style>
+#legal-rights button{
+padding:16px 5px;
+border:0;
+border-radius:9px;
+background:#17365d;
+color:white;
+font-size:14px;
+}
+</style>
+
 </body>
 </html>
