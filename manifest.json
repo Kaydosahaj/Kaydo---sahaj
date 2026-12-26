@@ -1,0 +1,11 @@
+{
+  "name": "કાયદો સહજ",
+  "short_name": "કાયદો સહજ",
+  "description": "કાયદાની સમજ, દરેક નાગરિક સુધી",
+  "start_url": "/Kaydo---sahaj/",
+  "scope": "/Kaydo---sahaj/",
+  "display": "standalone",
+  "background_color": "#f5f1e8",
+  "theme_color": "#172b4d",
+  "lang": "gu"
+}
