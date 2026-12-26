@@ -809,5 +809,105 @@ footer {
 <div class="card"><h4>કલમ 358 – રદબાતલ અને બચાવ (Repeal and Savings)</h4><p>જૂની ભારતીય દંડ સંહિતા (IPC) રદ થાય છે. પરંતુ અગાઉના કાયદા હેઠળ ઊભા થયેલા હકો, જવાબદારીઓ, સજાઓ અને કાર્યવાહી માટેની બચાવ જોગવાઈઓ જળવાય છે.</p></div>
 </section>
 
+<section id="bnss-section" style="padding:20px;background:#f4f1e9;border-radius:12px;margin:15px 0;">
+<h2 style="text-align:center;">⚖️ BNSS 2023</h2>
+<h3 style="text-align:center;">ભારતીય નાગરિક સુરક્ષા સંહિતા</h3>
+<p style="text-align:center;">531 કલમો | 39 અધ્યાય</p>
+
+<input id="bnssInput" type="number" min="1" max="531"
+placeholder="કલમ નંબર લખો"
+style="width:100%;padding:12px;box-sizing:border-box;">
+
+<button onclick="bnssSearch()"
+style="width:100%;padding:12px;margin-top:8px;background:#17365d;color:white;border:0;border-radius:8px;">
+કલમ શોધો
+</button>
+
+<div id="bnssOutput" style="background:white;padding:12px;margin-top:12px;border-radius:8px;">
+કલમ પસંદ કરો.
+</div>
+
+<div id="bnssChapters"></div>
+
+<a href="https://www.indiacode.nic.in/bitstream/123456789/21920/1/the_bharatiya_nagarik_suraksha_sanhita%2C_2023.pdf"
+target="_blank">📖 સત્તાવાર BNSS Bare Act</a>
+</section>
+
+<script>
+(function(){
+const ranges=[
+[1,5,"પ્રારંભિક જોગવાઈઓ"],
+[6,20,"ફોજદારી અદાલતો અને અધિકારીઓ"],
+[21,29,"અદાલતોની સત્તાઓ"],
+[30,34,"વરિષ્ઠ પોલીસ અધિકારીઓની સત્તાઓ"],
+[35,62,"વ્યક્તિઓની ધરપકડ"],
+[63,93,"હાજરી ફરજિયાત કરવાના હુકમો"],
+[94,110,"દસ્તાવેજો અને વસ્તુઓ રજૂ કરાવવી"],
+[111,124,"પારસ્પરિક સહાય અને મિલકત જપ્તી"],
+[125,143,"શાંતિ અને સારા વર્તનની જામીનગીરી"],
+[144,147,"ભરણપોષણ"],
+[148,167,"જાહેર વ્યવસ્થા અને શાંતિ"],
+[168,172,"પોલીસની નિવારક કાર્યવાહી"],
+[173,196,"પોલીસને માહિતી અને તપાસ"],
+[197,209,"ફોજદારી અદાલતોનું અધિકારક્ષેત્ર"],
+[210,222,"કાર્યવાહી શરૂ કરવાની શરતો"],
+[223,226,"મેજિસ્ટ્રેટ સમક્ષ ફરિયાદ"],
+[227,233,"મેજિસ્ટ્રેટ સમક્ષ કાર્યવાહી"],
+[234,247,"આરોપ"],
+[248,260,"સેશન્સ અદાલતમાં ટ્રાયલ"],
+[261,273,"વોરંટ કેસનો ટ્રાયલ"],
+[274,282,"સમન્સ કેસનો ટ્રાયલ"],
+[283,288,"ટૂંકી સુનાવણી"],
+[289,300,"પ્લી બાર્ગેનિંગ"],
+[301,306,"જેલમાં બંધ વ્યક્તિની હાજરી"],
+[307,336,"સાક્ષ્ય"],
+[337,366,"તપાસ અને ટ્રાયલની સામાન્ય જોગવાઈઓ"],
+[367,378,"માનસિક અસ્વસ્થતાવાળા આરોપી"],
+[379,391,"ન્યાયપ્રશાસનને અસર કરતા ગુનાઓ"],
+[392,406,"ચુકાદો"],
+[407,412,"મૃત્યુદંડની પુષ્ટિ"],
+[413,435,"અપીલ"],
+[436,445,"રેફરન્સ અને રિવિઝન"],
+[446,452,"ફોજદારી કેસનું ટ્રાન્સફર"],
+[453,477,"સજાનો અમલ અને ફેરફાર"],
+[478,496,"જામીન અને બોન્ડ"],
+[497,505,"મિલકતનો નિકાલ"],
+[506,512,"અનિયમિત કાર્યવાહી"],
+[513,519,"મર્યાદા"],
+[520,531,"પરચૂરણ જોગવાઈઓ"]
+];
+
+const root=document.getElementById("bnssChapters");
+const out=document.getElementById("bnssOutput");
+
+function show(n){
+const c=ranges.find(x=>n>=x[0]&&n<=x[1]);
+out.innerHTML="<h3>BNSS કલમ "+n+"</h3><p>અધ્યાય: "+c[2]+"</p><p>કલમ "+n+"નો મૂળ પાઠ અને વિગતવાર ગુજરાતી અર્થ સત્તાવાર Bare Act સાથે ચકાસવાનો રહેશે.</p>";
+}
+
+window.bnssSearch=function(){
+const n=Number(document.getElementById("bnssInput").value);
+if(Number.isInteger(n)&&n>=1&&n<=531) show(n);
+else out.textContent="1 થી 531 વચ્ચેનો સાચો કલમ નંબર લખો.";
+};
+
+ranges.forEach((c,i)=>{
+const h=document.createElement("h3");
+h.textContent="અધ્યાય "+(i+1)+" – "+c[2]+" (કલમ "+c[0]+" થી "+c[1]+")";
+root.appendChild(h);
+const d=document.createElement("div");
+d.style.cssText="display:grid;grid-template-columns:repeat(5,1fr);gap:5px;";
+for(let n=c[0];n<=c[1];n++){
+const b=document.createElement("button");
+b.textContent=n;
+b.style.cssText="padding:8px;background:#17365d;color:white;border:0;border-radius:5px;";
+b.onclick=()=>show(n);
+d.appendChild(b);
+}
+root.appendChild(d);
+});
+})();
+</script>
+
 </body>
 </html>
