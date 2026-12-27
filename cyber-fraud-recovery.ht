@@ -1,0 +1,343 @@
+
+<!DOCTYPE html>
+<html lang="gu">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>સાયબર ફ્રોડથી બચાવ - કાયદો સહજ</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f3f5f9;
+  color: #222;
+  line-height: 1.8;
+}
+
+header {
+  background: #102b50;
+  color: white;
+  text-align: center;
+  padding: 28px 15px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 26px;
+}
+
+header p {
+  margin: 5px 0 0;
+  color: #dce7f5;
+}
+
+.container {
+  max-width: 900px;
+  margin: 22px auto;
+  padding: 0 14px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  margin-bottom: 17px;
+  border-radius: 12px;
+  box-shadow: 0 2px 9px rgba(0,0,0,0.06);
+}
+
+h2 {
+  color: #102b50;
+  font-size: 21px;
+  margin-top: 0;
+}
+
+ul, ol {
+  padding-left: 22px;
+}
+
+li {
+  margin-bottom: 8px;
+}
+
+a {
+  color: #0759a5;
+  overflow-wrap: anywhere;
+}
+
+.portal {
+  display: inline-block;
+  background: #102b50;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 7px;
+  text-decoration: none;
+  margin: 7px 0;
+}
+
+.back {
+  display: inline-block;
+  background: #102b50;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 7px;
+  text-decoration: none;
+  margin: 8px 0 20px;
+}
+
+.alert {
+  background: #fff0ed;
+  border-left: 4px solid #d64b3d;
+  padding: 14px;
+  border-radius: 6px;
+}
+
+.note {
+  background: #fff6df;
+  border-left: 4px solid #e0a526;
+  padding: 14px;
+  border-radius: 6px;
+}
+
+footer {
+  background: #102b50;
+  color: white;
+  text-align: center;
+  padding: 20px 10px;
+  margin-top: 30px;
+}
+
+footer p {
+  margin: 4px;
+}
+
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 23px;
+  }
+
+  .card {
+    padding: 16px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>સાયબર ફ્રોડથી બચાવ</h1>
+  <p>કાયદો સહજ – કાનૂની જાગૃતિ સૌના માટે</p>
+</header>
+
+<div class="container">
+
+<a class="back" href="knowledge.html">← જ્ઞાન વિભાગમાં પાછા જાઓ</a>
+
+<div class="card">
+<h2>1. સાયબર ક્રાઇમ એટલે શું?</h2>
+<p>
+મોબાઇલ, કમ્પ્યુટર, ઇન્ટરનેટ અથવા ડિજિટલ માધ્યમનો
+ઉપયોગ કરીને કરવામાં આવતી ગેરકાયદેસર પ્રવૃત્તિને
+સામાન્ય રીતે સાયબર ક્રાઇમ કહેવામાં આવે છે.
+</p>
+<p>ઉદાહરણ તરીકે:</p>
+<ul>
+<li>ઓનલાઈન પૈસાની છેતરપિંડી.</li>
+<li>નકલી વેબસાઇટ અથવા લિંક દ્વારા છેતરપિંડી.</li>
+<li>સોશિયલ મીડિયા એકાઉન્ટ હેક કરવું.</li>
+<li>ઓળખનો ખોટો ઉપયોગ કરવો.</li>
+<li>નકલી નોકરી અથવા લોનની લાલચ આપવી.</li>
+<li>ઓનલાઈન ધમકી અથવા બ્લેકમેઇલ કરવું.</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>2. ઓનલાઈન પૈસાની છેતરપિંડી થાય તો તરત શું કરવું?</h2>
+<p>
+જો તમારા બેંક ખાતામાંથી UPI, કાર્ડ અથવા નેટ બેન્કિંગ
+દ્વારા પૈસા છેતરપિંડીથી ઉપાડી લેવામાં આવ્યા હોય,
+તો સમય બગાડ્યા વગર પગલાં લો.
+</p>
+<ol>
+<li>તરત જ 1930 સાયબર હેલ્પલાઇન પર ફોન કરો.</li>
+<li>National Cyber Crime Reporting Portal પર ફરિયાદ નોંધાવો.</li>
+<li>તમારી બેંકને તેની સત્તાવાર હેલ્પલાઇન અથવા શાખા દ્વારા જાણ કરો.</li>
+<li>જરૂર પડે તો કાર્ડ, UPI અથવા નેટ બેન્કિંગ સુરક્ષિત કરાવો.</li>
+<li>ફરિયાદ નંબર અને બેંકની ફરિયાદનો રેફરન્સ નંબર સાચવો.</li>
+<li>સંબંધિત પોલીસ સ્ટેશનનો સંપર્ક કરો અને જરૂર મુજબ લેખિત ફરિયાદ આપો.</li>
+</ol>
+<div class="alert">
+<strong>ખાસ યાદ રાખો:</strong>
+1930 પર શક્ય તેટલી વહેલી તકે જાણ કરો.
+ઝડપી ફરિયાદથી નાણાં રોકાવાની શક્યતા વધી શકે છે,
+પરંતુ પૈસા પાછા મળવાની ખાતરી હોતી નથી.
+</div>
+</div>
+
+<div class="card">
+<h2>3. 1930 હેલ્પલાઇન શું છે?</h2>
+<p>
+1930 ભારત સરકારની National Cyber Crime Helpline છે.
+ખાસ કરીને ઓનલાઈન નાણાકીય છેતરપિંડીની જાણ કરવા
+માટે તેનો ઉપયોગ કરી શકાય છે.
+</p>
+<p><strong>સાયબર નાણાકીય છેતરપિંડી હેલ્પલાઇન:</strong></p>
+<h2 style="color:#c62828; font-size:30px;">1930</h2>
+<a class="portal" href="https://www.cybercrime.gov.in/" target="_blank" rel="noopener">
+સાયબર ક્રાઇમ પોર્ટલ ખોલો
+</a>
+</div>
+
+<div class="card">
+<h2>4. ઓનલાઈન સાયબર ફરિયાદ કેવી રીતે કરવી?</h2>
+<ol>
+<li>સત્તાવાર National Cyber Crime Reporting Portal ખોલો.</li>
+<li>ફરિયાદ નોંધાવવાનો વિકલ્પ પસંદ કરો.</li>
+<li>પોર્ટલની સૂચનાઓ વાંચો.</li>
+<li>જરૂર મુજબ નોંધણી અથવા લોગિન કરો.</li>
+<li>ઘટનાની તારીખ, સમય અને વિગતો લખો.</li>
+<li>ચુકવણીની વિગતો અને ઉપલબ્ધ પુરાવા જોડો.</li>
+<li>ફરિયાદ સબમિટ કર્યા પછી મળેલો રેફરન્સ નંબર સાચવો.</li>
+</ol>
+<a class="portal" href="https://www.cybercrime.gov.in/" target="_blank" rel="noopener">
+National Cyber Crime Reporting Portal
+</a>
+<p>
+આ પોર્ટલ ગૃહ મંત્રાલય, ભારત સરકાર દ્વારા સંચાલિત છે.
+</p>
+</div>
+
+<div class="card">
+<h2>5. Digital Arrest એટલે શું?</h2>
+<p>
+Digital Arrestના નામે થતી છેતરપિંડીમાં ઠગ લોકો પોતાને
+પોલીસ, CBI, ED અથવા અન્ય સરકારી અધિકારી તરીકે ઓળખાવે છે.
+તેઓ વીડિયો કોલ કરીને ખોટા આરોપો લગાવે છે અને
+ધરપકડની ધમકી આપીને પૈસા માંગે છે.
+</p>
+<div class="alert">
+<strong>મહત્વપૂર્ણ:</strong>
+ભારતીય કાયદામાં Digital Arrest નામની કોઈ કાનૂની
+ધરપકડની પ્રક્રિયા નથી. કોઈ અધિકારી વીડિયો કોલ પર
+તમારી ડિજિટલ ધરપકડ કરી શકતો નથી.
+</div>
+<p>આવી પરિસ્થિતિમાં:</p>
+<ul>
+<li>ગભરાશો નહીં.</li>
+<li>કોઈને પૈસા ટ્રાન્સફર કરશો નહીં.</li>
+<li>OTP, PIN અથવા બેંકની ગુપ્ત માહિતી આપશો નહીં.</li>
+<li>કોલ બંધ કરીને પરિવારના વિશ્વાસુ સભ્યને જાણ કરો.</li>
+<li>સત્તાવાર માધ્યમથી સંબંધિત વિભાગની ખરાઈ કરો.</li>
+<li>છેતરપિંડીનો પ્રયાસ હોય તો સત્તાવાળાઓને જાણ કરો.</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>6. UPI અને બેંકિંગમાં સાવચેતી</h2>
+<ul>
+<li>UPI PIN કોઈને પણ જણાવશો નહીં.</li>
+<li>પૈસા મેળવવા માટે UPI PIN નાખવાની જરૂર પડતી નથી.</li>
+<li>અજાણી લિંક પર ક્લિક કરવાનું ટાળો.</li>
+<li>અજાણી વ્યક્તિને સ્ક્રીન શેરિંગની મંજૂરી આપશો નહીં.</li>
+<li>બેંકના નામે આવતા નકલી ફોનથી સાવચેત રહો.</li>
+<li>OTP, CVV, પાસવર્ડ અને કાર્ડની ગુપ્ત વિગતો શેર ન કરો.</li>
+<li>મોબાઇલમાં અજાણી એપ ઇન્સ્ટોલ કરતાં પહેલાં તપાસો.</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>7. સાયબર ફરિયાદ માટે કયા પુરાવા સાચવવા?</h2>
+<ul>
+<li>બેંક ટ્રાન્ઝેક્શનની વિગતો.</li>
+<li>UPI ID અથવા ટ્રાન્ઝેક્શન નંબર.</li>
+<li>ફોન નંબર અને મેસેજના સ્ક્રીનશોટ.</li>
+<li>ઈમેલ અથવા સોશિયલ મીડિયા સંદેશા.</li>
+<li>ફરિયાદનો રેફરન્સ નંબર.</li>
+<li>બેંક સાથે થયેલી વાતચીતની વિગતો.</li>
+</ul>
+<p>
+પુરાવા ડિલીટ ન કરો અને મૂળ માહિતીમાં ફેરફાર ન કરો.
+</p>
+</div>
+
+<div class="card">
+<h2>8. સોશિયલ મીડિયા એકાઉન્ટ હેક થાય તો?</h2>
+<ul>
+<li>એકાઉન્ટનો પાસવર્ડ બદલો, જો પ્રવેશ ઉપલબ્ધ હોય.</li>
+<li>સુરક્ષા સેટિંગમાં બે-પગલાની ચકાસણી ચાલુ કરો.</li>
+<li>અજાણ્યા ડિવાઇસમાંથી લોગઆઉટ કરો.</li>
+<li>સોશિયલ મીડિયા પ્લેટફોર્મ પર એકાઉન્ટ રિપોર્ટ કરો.</li>
+<li>જરૂર પડે તો સાયબર ક્રાઇમ પોર્ટલ પર ફરિયાદ કરો.</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>9. શંકાસ્પદ કોલ અથવા મેસેજની જાણ</h2>
+<p>
+કોઈ શંકાસ્પદ છેતરપિંડીવાળો કોલ, SMS અથવા WhatsApp
+મેસેજ મળે તો Sanchar Saathiના Chakshu વિભાગમાં
+તેની જાણ કરી શકાય છે.
+</p>
+<a class="portal" href="https://www.sancharsaathi.gov.in/" target="_blank" rel="noopener">
+Sanchar Saathi Portal
+</a>
+<p>
+જો પૈસાની છેતરપિંડી થઈ ગઈ હોય તો માત્ર શંકાસ્પદ
+સંદેશની જાણ પૂરતી નથી. 1930 અને સાયબર ક્રાઇમ પોર્ટલ
+પર પણ ફરિયાદ કરો.
+</p>
+</div>
+
+<div class="card">
+<h2>10. ઉપયોગી સત્તાવાર લિંક્સ</h2>
+<ul>
+<li>
+<a href="https://www.cybercrime.gov.in/" target="_blank" rel="noopener">
+National Cyber Crime Reporting Portal
+</a>
+</li>
+<li>
+<a href="https://www.mha.gov.in/" target="_blank" rel="noopener">
+Ministry of Home Affairs
+</a>
+</li>
+<li>
+<a href="https://www.rbi.org.in/" target="_blank" rel="noopener">
+Reserve Bank of India
+</a>
+</li>
+<li>
+<a href="https://www.sancharsaathi.gov.in/" target="_blank" rel="noopener">
+Sanchar Saathi
+</a>
+</li>
+</ul>
+</div>
+
+<div class="card note">
+<h2>ખાસ નોંધ</h2>
+<p>
+આ માહિતી સામાન્ય કાનૂની જાગૃતિ માટે છે.
+સાયબર છેતરપિંડીનો ભોગ બન્યા હો તો તાત્કાલિક
+સત્તાવાર હેલ્પલાઇન અને સંબંધિત વિભાગનો સંપર્ક કરો.
+ફરિયાદ નોંધાવવાથી નાણાં પરત મળવાની ખાતરી મળતી નથી.
+</p>
+</div>
+
+<a class="back" href="knowledge.html">← જ્ઞાન વિભાગમાં પાછા જાઓ</a>
+
+</div>
+
+<footer>
+<p><strong>© 2026 કાયદો સહજ</strong></p>
+<p>કાનૂની જાગૃતિ સૌના માટે</p>
+<p>જ્ઞાનથી જાગૃતિ, જાગૃતિથી અધિકાર</p>
+</footer>
+
+</body>
+</html>
