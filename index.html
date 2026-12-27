@@ -117,20 +117,60 @@ footer {
 <p>ગુનાઓ અને તેની સજાની જોગવાઈઓ સમજીએ.</p>
 </a>
 
-<div class="law">
+<a href="#bnss-section" class="law" style="display:block; text-decoration:none; color:inherit;">
 <h3>ભારતીય નાગરિક સુરક્ષા સંહિતા (BNSS)</h3>
 <p>ફોજદારી ન્યાયપ્રક્રિયા વિશે જાણીએ.</p>
-</div>
+</a>
 
-<div class="law">
+<a href="#bsa-section" class="law" style="display:block; text-decoration:none; color:inherit;">
 <h3>ભારતીય સાક્ષ્ય અધિનિયમ (BSA)</h3>
 <p>પુરાવા અને સાક્ષી અંગેના કાયદા સમજીએ.</p>
-</div>
+</a>
 
 <div class="law">
 <h3>બંધારણના અધિકારો</h3>
 <p>દરેક નાગરિકના મૂળભૂત અધિકારો જાણીએ.</p>
 </div>
+<a href="#police-services" class="law" style="display:block; text-decoration:none; color:inherit;">
+<h3>ગુજરાત પોલીસ સેવાઓ</h3>
+<p>પોલીસની નાગરિક સેવાઓ અને ઓનલાઇન સુવિધાઓ જાણો.</p>
+</a>
+  <a href="#women-child" class="law" style="display:block; text-decoration:none; color:inherit;">
+<h3>👩 મહિલા અને બાળ સુરક્ષા</h3>
+<p>મહિલાઓ અને બાળકોના કાનૂની અધિકારો જાણો.</p>
+</a>
+<a href="#land-revenue" class="law" style="display:block; text-decoration:none; color:inherit;">
+<h3>🌾 જમીન અને મહેસૂલ</h3>
+<p>જમીન, 7/12, હકપત્રક અને મહેસૂલી કાયદા જાણો.</p>
+</a>
+<a href="#labour-rights" class="law" style="display:block; text-decoration:none; color:inherit;">
+<h3>👷 મજૂર અને કર્મચારી અધિકારો</h3>
+<p>પગાર, રજા અને કામદારોના કાનૂની અધિકારો જાણો.</p>
+</a>
+<a href="#rent-rights" class="law" style="display:block; text-decoration:none; color:inherit;">
+<h3>🏠 ભાડૂત અને મકાનમાલિક</h3>
+<p>ભાડા કરાર, ડિપોઝિટ અને મકાન સંબંધિત અધિકારો જાણો.</p>
+</a>
+<a href="#family-law" class="law" style="display:block; text-decoration:none; color:inherit;">
+<h3>👨‍👩‍👧 વારસાઈ અને કુટુંબ કાયદા</h3>
+<p>વારસાઈ, મિલકત અને કુટુંબ સંબંધિત કાયદા જાણો.</p>
+</a>
+<a href="#marriage-law" class="law" style="display:block; text-decoration:none; color:inherit;">
+<h3>💍 લગ્ન અને છૂટાછેડા</h3>
+<p>લગ્ન, છૂટાછેડા અને લગ્ન સંબંધિત કાયદા જાણો.</p>
+</a>
+<a href="#consumer-rights" class="law" style="display:block; text-decoration:none; color:inherit;">
+<h3>🛒 ગ્રાહક સુરક્ષા</h3>
+<p>ગ્રાહકોના અધિકારો અને ફરિયાદ કરવાની પ્રક્રિયા જાણો.</p>
+</a>
+<a href="#government-documents" class="law" style="display:block; text-decoration:none; color:inherit;">
+<h3>📄 સરકારી દસ્તાવેજો</h3>
+<p>આધાર, પાનકાર્ડ અને અન્ય સરકારી દસ્તાવેજોની માહિતી.</p>
+</a>
+<a href="#court-process" class="law" style="display:block; text-decoration:none; color:inherit;">
+<h3>⚖️ કોર્ટમાં કેસ કરવાની પ્રક્રિયા</h3>
+<p>કોર્ટમાં કેસ દાખલ કરવાની અને કાનૂની પ્રક્રિયાની માહિતી.</p>
+</a>
 </section>
 <section id="bns-index">
 <h2>ભારતીય ન્યાય સંહિતા, 2023</h2>
@@ -5334,5 +5374,18 @@ document.getElementById("court-answer").innerHTML =
 </script>
 
 <!-- END COURT PROCESS GUIDE -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  document.querySelectorAll('a[href^="#"]').forEach(function(link) {
+    link.addEventListener("click", function(e) {
+      const target = document.querySelector(this.getAttribute("href"));
+      if (target) {
+        e.preventDefault();
+        target.scrollIntoView({ behavior: "smooth" });
+      }
+    });
+  });
+});
+</script>
 </body>
 </html>
