@@ -5461,5 +5461,43 @@ document.addEventListener("DOMContentLoaded", function () {
   });
 });
 </script>
+  
+<script>
+function searchKaydo() {
+  const query = document.getElementById("kaydoSearch").value.trim().toLowerCase();
+
+  if (!query) {
+    alert("કૃપા કરીને શોધવા માટે વિષય લખો.");
+    return;
+  }
+
+  const sections = document.querySelectorAll("section");
+  let found = [];
+
+  sections.forEach(section => {
+    if (section.innerText.toLowerCase().includes(query)) {
+      found.push(section);
+    }
+  });
+
+  if (found.length > 0) {
+    found[0].scrollIntoView({
+      behavior: "smooth",
+      block: "start"
+    });
+
+    alert("તમારી શોધ સાથે સંબંધિત " + found.length + " વિભાગ મળ્યા.");
+  } else {
+    alert("માફ કરશો, આ વિષય મળ્યો નથી.");
+  }
+}
+
+document.getElementById("kaydoSearch").addEventListener("keydown", function(e) {
+  if (e.key === "Enter") {
+    searchKaydo();
+  }
+});
+</script>
+
 </body>
 </html>
